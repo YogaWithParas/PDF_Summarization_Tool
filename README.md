@@ -52,3 +52,7 @@ fitz (PyMuPDF)
 pandas
 openpyxl
 xlsxwriter
+
+## Development roadmap
+
+See [Policy Pal build plan](AGENTIC_BUILD_PLAN.md) for the proposed upgrade and its acceptance criteria.
